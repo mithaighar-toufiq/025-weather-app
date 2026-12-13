@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#025 Weather App</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><circle cx="24" cy="24" r="12" fill="#f2a541"/><g stroke="#f2a541" stroke-width="3"><path d="M24 4v6M4 24h6M10 10l4 4M38 10l-4 4"/></g><path d="M22 50a10 10 0 0 1 2-19.8A13 13 0 0 1 49 36a8 8 0 0 1-2 14Z" fill="#fff"/></svg>
+<div><span class="tag">#025 · Intermediate</span><h1>Weather App</h1><div>Search a city, see today, hourly and 7 days.</div></div></header>
+<main>
+<p class="sim">SIMULATED DATA — this app has no weather API and no internet. Every temperature is generated on your device by a seeded simulation engine. Do not use it for real decisions.</p>
+<div class="search"><input id="q" type="search" placeholder="Search city… e.g. Bengaluru" aria-label="Search city" autocomplete="off">
+<button id="goBtn">Search</button><button id="unitBtn" class="alt">Show °F</button><div id="suggest" hidden></div></div>
+<p id="msg" role="alert"></p>
+<div class="chips" id="chips"></div>
+<section class="hero" style="margin-top:14px"><div><h2 id="cityName" style="margin:0"></h2><div class="cond" id="cond"></div>
+<div id="feels"></div></div><div class="temp" id="temp">--</div></section>
+<section class="grid">
+<div>Humidity<b id="hum">--</b></div><div>Wind<b id="wind">--</b></div>
+<div>UV index (sim)<b id="uv">--</b></div><div>Rain chance<b id="rain">--</b></div></section>
+<section class="panel"><h2>Hourly temperature (simulated)</h2><canvas id="chart" width="900" height="200" aria-label="Hourly temperature chart"></canvas><p id="chartAlt"></p></section>
+<section><h2>7-day forecast (simulated)</h2><div class="days" id="days"></div></section>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
